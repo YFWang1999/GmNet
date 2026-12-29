@@ -58,9 +58,9 @@ python3 -m torch.distributed.launch --nproc_per_node=8 train_imagenet.py --data 
 
 ## Pretrained GmNet-S3
 
-[Download gmnet_s3.npy](https://github.com/YFWang1999/GmNet/releases/download/gmnet-s3-v2/gmnet_s3.npy) · [Loading code and checksum](https://github.com/YFWang1999/GmNet/releases/tag/gmnet-s3-v2)
+[Download gmnet_s3.npy](https://raw.githubusercontent.com/YFWang1999/GmNet/main/checkpoints/gmnet_s3.npy) · [Loading code and checksum](checkpoints/README.md)
 
-This checkpoint achieved **79.228% Top-1** and **94.682% Top-5** on all 50,000 ImageNet-1K validation images with a single 224 × 224 center crop (`crop_pct=0.875`). It uses BatchNorm in `f1`, `g` and `dwconv2`. If you downloaded the earlier Google Drive file, please download this version again. The filename and size are unchanged.
+The checkpoint is included in this repository at `checkpoints/gmnet_s3.npy`. It achieved **79.228% Top-1** and **94.682% Top-5** on all 50,000 ImageNet-1K validation images with a single 224 × 224 center crop (`crop_pct=0.875`). If you have an earlier copy, verify its checksum before use. The filename and size are unchanged.
 
 ## Speed test
 
