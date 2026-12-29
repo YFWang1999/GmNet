@@ -56,7 +56,11 @@ To train the model on a single node with 8 GPUs for 300 epochs and distributed e
 python3 -m torch.distributed.launch --nproc_per_node=8 train_imagenet.py --data {path to dataset} --model gmnet_s3 -b 256 --lr 3e-3 --weight-decay 0.05 --aa rand-m1-mstd0.5-inc1 --cutmix 0.2 --color-jitter 0. --drop-path 0. --log-wandb
 ```
 
-You can find the checkpoints in [Google Drive](https://drive.google.com/drive/folders/1hUF4ozaNTLl6TxQM87jOfD7evWD585NY?usp=drive_link) (Keep Updating ...)
+## Pretrained GmNet-S3
+
+[Download gmnet_s3.npy](https://github.com/YFWang1999/GmNet/releases/download/gmnet-s3-v2/gmnet_s3.npy) · [Loading code and checksum](https://github.com/YFWang1999/GmNet/releases/tag/gmnet-s3-v2)
+
+This checkpoint achieved **79.228% Top-1** and **94.682% Top-5** on all 50,000 ImageNet-1K validation images with a single 224 × 224 center crop (`crop_pct=0.875`). It uses BatchNorm in `f1`, `g` and `dwconv2`. If you downloaded the earlier Google Drive file, please download this version again. The filename and size are unchanged.
 
 ## Speed test
 
